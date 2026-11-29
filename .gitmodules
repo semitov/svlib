@@ -1,0 +1,3 @@
+[submodule "verigood"]
+	path = verigood
+	url = https://github.com/pietrolevo/verigood
