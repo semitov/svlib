@@ -11,5 +11,5 @@ It includes also:
 - bht
 
 # submodules
-For fast testing in C++ and GTest
+C++ testbenches with Verilator and GTest
 - https://github.com/pietrolevo/verigood
